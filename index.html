@@ -56,7 +56,72 @@
 </head>
 <body class="bg-white text-gray-900 font-sans antialiased pt-16">
 
-  <!-- Seções serão adicionadas nas próximas tasks -->
+  <!-- HEADER -->
+  <header id="header" class="fixed top-0 left-0 right-0 z-50 bg-navy-900/95 backdrop-blur-sm border-b border-navy-700">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+
+        <!-- Logo -->
+        <a href="#hero" class="flex flex-col leading-tight" aria-label="Perito das Engenharias - Início">
+          <span class="text-gold-500 text-xs font-semibold tracking-widest uppercase">Perito das</span>
+          <span class="text-white text-lg font-extrabold tracking-tight">Engenharias</span>
+        </a>
+
+        <!-- Nav desktop -->
+        <nav class="hidden md:flex items-center gap-8" aria-label="Navegação principal">
+          <a href="#sobre" class="text-gray-300 hover:text-gold-500 text-sm font-medium transition-colors">Sobre</a>
+          <a href="#servicos" class="text-gray-300 hover:text-gold-500 text-sm font-medium transition-colors">Serviços</a>
+          <a href="#atuacao" class="text-gray-300 hover:text-gold-500 text-sm font-medium transition-colors">Atuação</a>
+          <a href="#contato" class="text-gray-300 hover:text-gold-500 text-sm font-medium transition-colors">Contato</a>
+        </nav>
+
+        <!-- CTA desktop -->
+        <a
+          href="https://wa.me/5511958769781?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20parecer%20t%C3%A9cnico."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="hidden md:inline-flex items-center gap-2 bg-gold-500 hover:bg-gold-300 text-navy-900 font-bold text-sm px-5 py-2.5 rounded transition-colors"
+          aria-label="Solicitar parecer técnico via WhatsApp"
+        >
+          Solicitar Parecer
+        </a>
+
+        <!-- Hambúrguer mobile -->
+        <button
+          id="menu-toggle"
+          class="md:hidden text-white p-2 rounded focus:outline-none"
+          aria-label="Abrir menu de navegação"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+        >
+          <svg id="icon-menu" xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="icon-close" xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Menu mobile -->
+      <div id="mobile-menu" class="hidden md:hidden pb-4" aria-label="Menu mobile">
+        <nav class="flex flex-col gap-3 pt-2 border-t border-navy-700">
+          <a href="#sobre" class="text-gray-300 hover:text-gold-500 text-sm font-medium py-1 transition-colors mobile-link">Sobre</a>
+          <a href="#servicos" class="text-gray-300 hover:text-gold-500 text-sm font-medium py-1 transition-colors mobile-link">Serviços</a>
+          <a href="#atuacao" class="text-gray-300 hover:text-gold-500 text-sm font-medium py-1 transition-colors mobile-link">Atuação</a>
+          <a href="#contato" class="text-gray-300 hover:text-gold-500 text-sm font-medium py-1 transition-colors mobile-link">Contato</a>
+          <a
+            href="https://wa.me/5511958769781?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20parecer%20t%C3%A9cnico."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="bg-gold-500 text-navy-900 font-bold text-sm px-4 py-2.5 rounded text-center mt-1"
+          >
+            Solicitar Parecer
+          </a>
+        </nav>
+      </div>
+    </div>
+  </header>
 
   <script type="module" src="/src/main.js"></script>
 </body>
