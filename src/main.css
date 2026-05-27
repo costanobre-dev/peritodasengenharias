@@ -18,12 +18,12 @@ html {
 
 /* Focus ring acessível */
 :focus-visible {
-  outline: 2px solid #C9A84C;
+  outline: 2px solid var(--color-gold-500);
   outline-offset: 2px;
 }
 
 /* Linha decorativa dourada reutilizável */
 .gold-line {
   height: 2px;
-  background: linear-gradient(90deg, transparent, #C9A84C, transparent);
+  background: linear-gradient(90deg, transparent, var(--color-gold-500), transparent);
 }
