@@ -5,20 +5,20 @@ const iconMenu = document.getElementById('icon-menu')
 const iconClose = document.getElementById('icon-close')
 
 menuToggle?.addEventListener('click', () => {
-  const isOpen = !mobileMenu.classList.contains('hidden')
-  mobileMenu.classList.toggle('hidden', isOpen)
-  iconMenu.classList.toggle('hidden', !isOpen)
-  iconClose.classList.toggle('hidden', isOpen)
-  menuToggle.setAttribute('aria-expanded', String(!isOpen))
+  const isOpen = !mobileMenu?.classList.contains('hidden')
+  mobileMenu?.classList.toggle('hidden', isOpen)
+  iconMenu?.classList.toggle('hidden', !isOpen)
+  iconClose?.classList.toggle('hidden', isOpen)
+  menuToggle?.setAttribute('aria-expanded', String(!isOpen))
 })
 
 // Fechar menu ao clicar em link mobile
 document.querySelectorAll('.mobile-link').forEach(link => {
   link.addEventListener('click', () => {
-    mobileMenu.classList.add('hidden')
-    iconMenu.classList.remove('hidden')
-    iconClose.classList.add('hidden')
-    menuToggle.setAttribute('aria-expanded', 'false')
+    mobileMenu?.classList.add('hidden')
+    iconMenu?.classList.remove('hidden')
+    iconClose?.classList.add('hidden')
+    menuToggle?.setAttribute('aria-expanded', 'false')
   })
 })
 
